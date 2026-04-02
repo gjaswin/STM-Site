@@ -10,7 +10,7 @@
 		"@types/google.maps": "^3.58.1",
 		"postcss-import": "^16.1.0",
 		"sass": "^1.86.3",
-		"svelte": "^5.26.2",
+		"svelte": "^5.55.1",
 		"svelte-adapter-bun": "^0.5.2",
 		"svelte-check": "^4.1.6",
 		"tailwindcss": "^4.1.3",
